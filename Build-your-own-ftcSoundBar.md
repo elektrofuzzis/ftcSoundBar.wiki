@@ -6,7 +6,7 @@ First, you need to organzize some components:
 * 1 x <a href="https://www.espressif.com/en/products/devkits/esp32-lyrat">espressif LyraT</a>.
 * 2 x <a href="https://www.puiaudio.com/products/as03104mr-n50-r">PUI audio speakers AS03104MR-N50-R</a>
 * 1 x <a href="https://www.amphenol-icc.com/quickie-66506001lf.html">pin header / wire to board connecttor 10 positions"</a>
-* 8 x <a href="https://www.fischerfriendswoman.de/index.php?p=7&sp=3#R7144"Bundhülse 8.4mm"</a>
+* 8 x <a href="https://www.fischerfriendswoman.de/index.php?p=7&sp=3#R7144"Bundhülse 8.4mm</a>
 * some cables
 
 Download <a href="https://www.thingiverse.com/thing:4691172">speaker and ftcSoundBar case</a> at thingiverse
