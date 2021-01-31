@@ -28,9 +28,13 @@ The lyraT board needs some simple modifications to get the I²C-connector and lo
 
 </table>
 
-# Loud speakers
+# Loud speaker box
 
-Setting up the speakers is quite easy. Connect a 2 cords cable to the loud speaker. Plug 2 "Bundhülse" into the mounting pad and solder the cords. Tight the mounting plate with a screw to the rear cap.
+Setting up the boxes is quite easy:
+* Connect a 2 cords cable to the loud speaker. 
+* Plug two "Bundhülse" into the mounting pad and solder the cords.
+* Set the loud speaker in the case by turning it to the left.
+* Tight the mounting plate with a screw to the rear cap.
 
 <table>
 <tr>
