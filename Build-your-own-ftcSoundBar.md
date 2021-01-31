@@ -35,7 +35,7 @@ Setting up the speakers is quite easy. Connect a 2 cords cable to the loud speak
 <table>
 <tr>
 <td height="300px"><img src="https://raw.githubusercontent.com/elektrofuzzis/ftcSoundBar/main/wikifiles/speaker.png" width="50%"></td>
-<td ><img src="https://raw.githubusercontent.com/elektrofuzzis/ftcSoundBar/main/wikifiles/speaker_front.png" width="50%"></td>
+<td><img src="https://raw.githubusercontent.com/elektrofuzzis/ftcSoundBar/main/wikifiles/speaker_front.png" ></td>
 </tr>
 </table>
 
