@@ -35,6 +35,7 @@ Setting up the boxes is quite easy:
 * Plug two "Bundhülse" into the mounting pad and solder the cords.
 * Set the loud speaker in the case by turning it to the left.
 * Tight the mounting plate with a screw to the rear cap.
+* Screw the rear cap with the box case.
 
 <table>
 <tr>
