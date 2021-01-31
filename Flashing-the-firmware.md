@@ -5,7 +5,7 @@ The firmware itself has a buildin firmware update feature:
 1. Download the new firmware (ftcSoundBar.bin) from the latest release. 
 2. Copy the file to your SD-Card.
 3. Plugin the SD-Card in your ftcSoundBar and restart the device.
-4. Connect wvia WEB-UI, switch to the settings page and press `update firmware`
+4. Connect via WEB-UI, switch to the settings page and press `update firmware`
 5. Wait until the update process finishes.
 
 # Flash the firmware the first time
