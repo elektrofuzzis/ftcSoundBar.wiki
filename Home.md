@@ -1,1 +1,1 @@
-#ftcSoundBar online manual
+# ftcSoundBar wiki
