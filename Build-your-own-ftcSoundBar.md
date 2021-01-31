@@ -12,7 +12,7 @@ Download and print <a href="https://www.thingiverse.com/thing:4691172">speaker a
 
 # ftcSoundBar
 <table>
-<tr ><td width="50%" height="800px"><img src="https://raw.githubusercontent.com/elektrofuzzis/ftcSoundBar/main/wikifiles/front_view.PNG" width="50%"></td>
+<tr ><td width="50%" height="300px"><img src="https://raw.githubusercontent.com/elektrofuzzis/ftcSoundBar/main/wikifiles/front_view.PNG" width="50%"></td>
     <td>At the front side of your LyraT board you need to remove the speaker connectors. Add some cables to GPIO32 and GPIO33 directly at the esp32-processor and fix it with some hot glue. The cables will e connected to the 10pos pin header in the ftcSoundBar case.</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/elektrofuzzis/ftcSoundBar/main/wikifiles/rear_view.PNG" width="50%"></td><td>remove the 4 pads. Add some cables from the rear side to connect to the "Bundhülse" which will be glued in the ftcSoundBar case.</td> </tr>
 </table>
