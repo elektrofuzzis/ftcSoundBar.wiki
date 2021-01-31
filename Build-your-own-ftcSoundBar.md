@@ -13,6 +13,6 @@ Download and print <a href="https://www.thingiverse.com/thing:4691172">speaker a
 # ftcSoundBar
 
 <img src="https://raw.githubusercontent.com/elektrofuzzis/ftcSoundBar/main/wikifiles/rear_view.PNG" width="50%">
-<img src="https://github.com/elektrofuzzis/ftcSoundBar/blob/master/wikifiles/rear_view.PNG" width="50%">
+<img src="https://raw.githubusercontent.com/elektrofuzzis/ftcSoundBar/main/wikifiles/front_view.PNG" width="50%">
 
 #Speakers
