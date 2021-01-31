@@ -12,7 +12,7 @@ Download and print <a href="https://www.thingiverse.com/thing:4691172">speaker a
 
 # ftcSoundBar
 
-<img src="wikifiles/front_view.png" width="50%">
-<img src="wikifiles/rear_view.png" width="50%">
+<img src="../wikifiles/front_view.png" width="50%">
+<img src="../wikifiles/rear_view.png" width="50%">
 
 #Speakers
