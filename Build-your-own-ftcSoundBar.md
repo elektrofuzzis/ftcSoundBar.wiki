@@ -11,7 +11,7 @@ First, you need to organzize some components:
 Download and print <a href="https://www.thingiverse.com/thing:4691172">speaker and ftcSoundBar case</a> at thingiverse
 
 # ftcSoundBar
-<table border="no"><tr>
-<td><img src="https://raw.githubusercontent.com/elektrofuzzis/ftcSoundBar/main/wikifiles/rear_view.PNG" width="30%"></td>
-<td><img src="https://raw.githubusercontent.com/elektrofuzzis/ftcSoundBar/main/wikifiles/front_view.PNG" width="30%"></td>
-</tr></table>
+<table>
+<tr><td><img src="https://raw.githubusercontent.com/elektrofuzzis/ftcSoundBar/main/wikifiles/front_view.PNG" width="30%"></td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/elektrofuzzis/ftcSoundBar/main/wikifiles/rear_view.PNG" width="30%"></td></tr>
+</table>
