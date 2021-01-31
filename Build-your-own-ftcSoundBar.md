@@ -23,7 +23,7 @@ The lyraT board needs some simple modifications to get the I²C-connector and lo
 <tr><td width="50%" height="300px"><img src="https://raw.githubusercontent.com/elektrofuzzis/ftcSoundBar/main/wikifiles/rear_view.PNG" width="75%"></td><td>Remove the 4 pads.<br><br>Add 2 loud speaker cables from the rear side to connect to the "Bundhülse" which will be glued in the ftcSoundBar case.<br><br>Connect the last cord of the i²c cable to the "-" pin of the battery connector.</td> </tr>
 
 <tr><td width="50%" height="300px"><img src="https://raw.githubusercontent.com/elektrofuzzis/ftcSoundBar/main/wikifiles/i2c.png" width="75%"></td>
-<td>Connect the i²c cable to the 10 pos pin header as shown on the left side.<br><br>The pin header is compliant with the fischertechnik-TXT extention port - pin 1 GND, pin 5 SDA, pin 6 SCL.
+<td>Connect the i²c cable to the 10 pos pin header as shown on the left side.<br><br>The pin header is compliant with the 3.3V fischertechnik-TXT extention port - pin 1 GND, pin 5 SDA, pin 6 SCL.
 </td></tr>
 
 </table>
