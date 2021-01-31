@@ -1,1 +1,1 @@
-To create o
+To build your own ftcSoundBar, you need a 3D printer and a soldering iron. If you don't have the needed equipment, you can purchase a ftcSoundBar at <a href="www.gundermann.org">www.gundermann.org<a>
