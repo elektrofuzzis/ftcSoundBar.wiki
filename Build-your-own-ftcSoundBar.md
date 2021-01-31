@@ -12,6 +12,9 @@ First, you need to organzize some components:
 Download and print <a href="https://www.thingiverse.com/thing:4691172">speaker and ftcSoundBar case</a> at thingiverse
 
 # ftcSoundBar
+
+The lyraT board needs some simple modifications to get the I²C-connector and loud speaker connectors to the right side of the case:
+
 <table>
 <tr >
 <td width="50%" height="300px"><img src="https://raw.githubusercontent.com/elektrofuzzis/ftcSoundBar/main/wikifiles/front_view.PNG" width="75%"></td>
