@@ -32,7 +32,7 @@ The lyraT board needs some simple modifications to get the I²C-connector and lo
 
 Setting up the speakers is quite easy. Connect a 2 cords cable to the loud speaker. Plug 2 "Bundhülse" into the mounting pad and solder the cords. Tight the mounting plate with a screw to the rear cap.
 
-<table>
+<table width="100%">
 <tr>
 <td height="300px"><img src="https://raw.githubusercontent.com/elektrofuzzis/ftcSoundBar/main/wikifiles/speaker.png"></td>
 <td><img src="https://raw.githubusercontent.com/elektrofuzzis/ftcSoundBar/main/wikifiles/speaker_front.png" ></td>
