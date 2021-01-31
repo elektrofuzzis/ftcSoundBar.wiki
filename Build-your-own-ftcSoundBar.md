@@ -12,6 +12,6 @@ Download and print <a href="https://www.thingiverse.com/thing:4691172">speaker a
 
 # ftcSoundBar
 <table>
-<tr><td><img src="https://raw.githubusercontent.com/elektrofuzzis/ftcSoundBar/main/wikifiles/front_view.PNG" width="30%"></td></tr>
-<tr><td><img src="https://raw.githubusercontent.com/elektrofuzzis/ftcSoundBar/main/wikifiles/rear_view.PNG" width="30%"></td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/elektrofuzzis/ftcSoundBar/main/wikifiles/front_view.PNG" width="50%"></td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/elektrofuzzis/ftcSoundBar/main/wikifiles/rear_view.PNG" width="50%"></td></tr>
 </table>
