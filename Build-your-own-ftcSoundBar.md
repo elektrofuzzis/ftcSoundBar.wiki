@@ -9,7 +9,7 @@ First, you need to organzize some components:
 * 8 x <a href="https://www.fischerfriendswoman.de/index.php?p=7&sp=3#R7144">Bundhülse 8.4mm</a>
 * some cables
 
-Download <a href="https://www.thingiverse.com/thing:4691172">speaker and ftcSoundBar case</a> at thingiverse
+Download and print <a href="https://www.thingiverse.com/thing:4691172">speaker and ftcSoundBar case</a> at thingiverse
 
 
 # ftcSoundBar
