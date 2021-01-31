@@ -1,3 +1,5 @@
+If you don't want, you don't need to build the software by your own. In every release, you could download the needed prebuild files.
+
 # Build ftcSoundBar's firmware
 
 To flash the ftcSoundBar firmware the first time, you need to install some tools on your PC.
@@ -14,4 +16,7 @@ To flash the ftcSoundBar firmware the first time, you need to install some tools
 
 # Build .so-library - TXT controller only
 
+1. Download and install gcc compiler arm-linux-gnueabihf from <a href="https://www.linaro.org/downloads/">linareo<a>
+2. arm-linux-gnueabihf-gcc.exe -Ilib\gcc\arm-linux-gnueabihf\4.9.1\include -c -fpic -Wall libftcSoundBar.cpp
+3. arm-linux-gnueabihf-gcc.exe -Ilib\gcc\arm-linux-gnueabihf\4.9.1\include -shared libftcSoundBar.o
 
