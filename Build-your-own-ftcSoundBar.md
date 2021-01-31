@@ -1,1 +1,1 @@
-To build your own ftcSoundBar, you need a 3D printer and a soldering iron. If you don't have the needed equipment, you can purchase a ftcSoundBar at <a href="www.gundermann.org">https://www.gundermann.org<a>
+To build your own ftcSoundBar, you need a 3D printer and a soldering iron. If you don't have the needed equipment, you can purchase a ftcSoundBar at <a href="www.gundermann.org">http://www.gundermann.org<a>
