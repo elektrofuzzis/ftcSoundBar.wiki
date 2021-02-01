@@ -9,3 +9,11 @@ This Chapter describes how to build up your own ftcSoundBar from scatch. If you 
 <a href="1.1-Build-your-own-ftcSoundBar-hardware">1.1 Build your own ftcSoundBar hardware<a><br>
 <a href="1.2-Build-the-software">1.2 Build the software<a><br>
 <a href="1.3-Flashing-the-firmware">1.3 Flashing the firmware<a>
+
+**Chapter 2: Use your ftcSoundBar with your favorite controller**
+
+2.1 fischertechnik TXT
+2.2 fischertechnik TX
+2.3 ftDuino
+2.4 esp-32 family
+2.5 ATMEL-based Arduino boards
