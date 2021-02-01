@@ -1,5 +1,7 @@
 If you don't want, you don't need to build the software by your own. In every release, you could download the needed prebuild files.
 
+The following text describes how to build your own release.
+
 # Build ftcSoundBar's firmware
 
 To flash the ftcSoundBar firmware the first time, you need to install some tools on your PC.
