@@ -2,7 +2,7 @@
 
 Welcome to the ftcSoundBar's online manual. This manual describes how to build your own ftcSoundBar and to use it with different controllers.
 
-Chapter 1: Setup your ftcSoundBar
+****Chapter 1: Setup your ftcSoundBar
 
 This Chapter describes how to build up your own ftcSoundBar from scatch. If you prefer to work with a prebuild system, you could purchase one at <a href="www.gundermann.org">http://www.gundermann.org/shop<a>
 
