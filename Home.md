@@ -12,8 +12,8 @@ This Chapter describes how to build up your own ftcSoundBar from scatch. If you 
 
 **Chapter 2: Use your ftcSoundBar with your favorite controller**
 
-2.1 fischertechnik TXT
-2.2 fischertechnik TX
-2.3 ftDuino
-2.4 esp-32 family
-2.5 ATMEL-based Arduino boards
+2.1 fischertechnik TXT<br>
+2.2 fischertechnik TX<br>
+2.3 ftDuino<br>
+2.4 esp-32 family<br>
+2.5 ATMEL-based Arduino boards<br>
