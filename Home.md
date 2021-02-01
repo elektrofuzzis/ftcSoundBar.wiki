@@ -17,7 +17,7 @@ This Chapter describes how to build up your own ftcSoundBar from scatch. If you 
 
 **Chapter 3: Use your ftcSoundBar with your favorite controller**
 
-3.1 fischertechnik TXT<br>
+<a href="3.1-fischertechnik-TXT">3.1 fischertechnik TXT</a><br>
 3.2 fischertechnik TX<br>
 3.3 ftDuino<br>
 3.4 esp-32 family<br>
