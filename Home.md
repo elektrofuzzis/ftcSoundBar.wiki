@@ -13,7 +13,7 @@ This Chapter describes how to build up your own ftcSoundBar from scatch. If you 
 **Chapter 2: Configure your ftcSoundBar via SD-Card and WEB-UI**
 
 <a href="2.1-Start-using-a-SD-Card">2.1 Start using a SD-Card<a><br>
-<a href="2.2-Using-the-ftcSoundBar's-WEB-UI"<2.2 Using the ftcSoundBar's WEB-UI<a><br>
+<a href="2.2-Using-the-ftcSoundBar's-WEB-UI">2.2 Using the ftcSoundBar's WEB-UI<a><br>
 
 **Chapter 3: Use your ftcSoundBar with your favorite controller**
 
