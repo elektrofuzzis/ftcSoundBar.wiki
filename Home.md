@@ -4,16 +4,21 @@ Welcome to the ftcSoundBar's online manual. This manual describes how to build y
 
 **Chapter 1: Setup your ftcSoundBar**
 
-This Chapter describes how to build up your own ftcSoundBar from scatch. If you prefer to work with a prebuild system, you could purchase one at <a href="www.gundermann.org">http://www.gundermann.org/shop<a>
+This Chapter describes how to build up your own ftcSoundBar from scatch. If you prefer to work with a prebuild system, you could purchase one at <a href="www.gundermann.org">http://www.gundermann.org/shop<a>. If you have already a ftcSoundBar please continue with chapter 2.
 
 <a href="1.1-Build-your-own-ftcSoundBar-hardware">1.1 Build your own ftcSoundBar hardware<a><br>
 <a href="1.2-Build-the-software">1.2 Build the software<a><br>
 <a href="1.3-Flashing-the-firmware">1.3 Flashing the firmware<a>
 
-**Chapter 2: Use your ftcSoundBar with your favorite controller**
+**Chapter 2: Configure your ftcSoundBar via SD-Card and WEB-UI**
 
-2.1 fischertechnik TXT<br>
-2.2 fischertechnik TX<br>
-2.3 ftDuino<br>
-2.4 esp-32 family<br>
-2.5 ATMEL-based Arduino boards<br>
+<a href="2.1-Start-using-a-SD-Card">2.1 Start using a SD-Card<a><br>
+<a href="2.2-Using-the-ftcSoundBar's-WEB-UI"<2.2 Using the ftcSoundBar's WEB-UI<a><br>
+
+**Chapter 3: Use your ftcSoundBar with your favorite controller**
+
+3.1 fischertechnik TXT<br>
+3.2 fischertechnik TX<br>
+3.3 ftDuino<br>
+3.4 esp-32 family<br>
+3.5 ATMEL-based Arduino boards<br>
