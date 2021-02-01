@@ -1,7 +1,11 @@
 # ftcSoundBar wiki
 
-Welcome to our online manual.
+Welcome to the ftcSoundBar's online manual. This manual describes how to build your own ftcSoundBar and to use it with different controllers.
 
-<a href="Build-your-own-ftcSoundBar-hardware">Build your own ftcSoundBar hardware<a><br>
-<a href="Build-the-software">Build the software<a><br>
-<a href="Flashing-the-firmware">Flashing the firmware<a>
+Chapter 1: Setup your ftcSoundBar
+
+This Chapter describes how to build up your own ftcSoundBar from scatch. If you prefer to work with a prebuild system, you could purchase one at <a href="www.gundermann.org">http://www.gundermann.org/shop<a>
+
+<a href="1.1-Build-your-own-ftcSoundBar-hardware">1.1 Build your own ftcSoundBar hardware<a><br>
+<a href="1.2-Build-the-software">1.2 Build the software<a><br>
+<a href="1.3-Flashing-the-firmware">1.3 Flashing the firmware<a>
