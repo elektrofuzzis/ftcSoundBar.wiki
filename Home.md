@@ -4,7 +4,7 @@ Welcome to the ftcSoundBar's online manual. This manual describes how to build y
 
 **Chapter 1: Setup your ftcSoundBar**
 
-This Chapter describes how to build up your own ftcSoundBar from scatch. If you prefer to work with a prebuild system, you could purchase one at <a href="www.gundermann.org">http://www.gundermann.org/shop<a>. If you have already a ftcSoundBar please continue with chapter 2.
+This Chapter describes how to build up your own ftcSoundBar from scratch. If you prefer to work with a prebuild system, you could purchase one at <a href="www.gundermann.org">http://www.gundermann.org/shop<a>. If you have already a ftcSoundBar please continue with chapter 2.
 
 <a href="1.1-Build-your-own-ftcSoundBar-hardware">1.1 Build your own ftcSoundBar hardware<a><br>
 <a href="1.2-Build-the-software">1.2 Build the software<a><br>
@@ -12,7 +12,9 @@ This Chapter describes how to build up your own ftcSoundBar from scatch. If you 
 
 **Chapter 2: Configure your ftcSoundBar via SD-Card and WEB-UI**
 
-<a href="2.1-Start-using-a-SD-Card">2.1 Start using a SD-Card<a><br>
+Once you build your system, you need to configure it now.
+
+<a href="2.1-Connect-your-ftcSoundBar-to-the-wifi-network">2.1 Connect your ftcSoundBar to the wifi network<a><br>
 <a href="2.2-Using-the-ftcSoundBar's-WEB-UI">2.2 Using the ftcSoundBar's WEB-UI<a><br>
 
 **Chapter 3: Use your ftcSoundBar with your favorite controller**
