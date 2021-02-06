@@ -28,7 +28,7 @@ This Chapter describes how to build up your own ftcSoundBar from scratch. If you
 <a href="3.2.4-CFW-and-python-using-wifi">3.2.4 CFW and python using wifi</a><br>
 <a href="3.3-fischertechnik-TX">3.3 fischertechnik TX</a><br>
 <a href="3.4-ftDuino">3.4 ftDuino</a><br>
-<a href="3,5-TX-PI">3.5 TX-Pi</a><br>
+<a href="3.5-TX-PI">3.5 TX-Pi</a><br>
 3.6 ATMEL-based Arduino boards<br>
 3.7 esp-32 family<br>
 3.8 Raspberry<br>
