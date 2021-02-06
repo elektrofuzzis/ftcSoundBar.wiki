@@ -30,5 +30,5 @@ This Chapter describes how to build up your own ftcSoundBar from scratch. If you
 <a href="3.4-ftDuino">3.4 ftDuino</a><br>
 <a href="3.5-TX-PI">3.5 TX-Pi</a><br>
 <a href="3.6-ATMEL-based Arduino-boards">3.6 ATMEL-based Arduino boards</a><br>
-3.7 esp-32 family<br>
+<a href="3.7-esp-32-family">3.7 esp-32 family</a><br>
 <a href="3.8-Raspberry-Pi">3.8 Raspberry Pi</a><br>
