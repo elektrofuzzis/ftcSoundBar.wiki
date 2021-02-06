@@ -22,7 +22,10 @@ This Chapter describes how to build up your own ftcSoundBar from scratch. If you
 
 3.1 WEB-UI<br>
 <a href="3.2-fischertechnik-TXT">3.2 fischertechnik TXT</a><br>
-<a href="3.2-fischertechnik-TXT#3.2.1">3.2.1 ROBOPro using local wifi</a><br>
+<a href="3.2-fischertechnik-TXT#3.2.1">ROBOPro using local wifi</a><br>
+<a href="3.2-fischertechnik-TXT#3.2.2">ROBOPro using TXT's AP wifi mode</a><br>
+<a href="3.2-fischertechnik-TXT#3.2.3">ROBOPRO using i²c-bus</a><br>
+<a href="3.2-fischertechnik-TXT#3.2.4">CFW and python using wifi</a><br>
 3.2 fischertechnik TX<br>
 3.3 ftDuino<br>
 3.4 esp-32 family<br>
