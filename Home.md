@@ -20,7 +20,7 @@ This Chapter describes how to build up your own ftcSoundBar from scratch. If you
 
 **Chapter 3: Useing the ftcSoundBar**
 
-3.1 WEB-UI
+3.1 WEB-UI<br>
 <a href="3.2-fischertechnik-TXT">3.2 fischertechnik TXT</a><br>
 3.2 fischertechnik TX<br>
 3.3 ftDuino<br>
