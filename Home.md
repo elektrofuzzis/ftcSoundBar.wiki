@@ -15,7 +15,7 @@ This Chapter describes how to build up your own ftcSoundBar from scratch. If you
 Once you build your system, you need to configure it now.
 
 <a href="2.1-Connect-the-ftcSoundBar-to-your-wifi-network">2.1 Connect your ftcSoundBar to your wifi network</a><br>
-<a href="2.2-Using-the-ftcSoundBar's-WEB-UI">2.2 Using the ftcSoundBar's WEB-UI</a><br>
+<a href="2.2-Configure-your-ftcSoundBar's-via-WEB-UI">2.2 Configure your ftcSoundBar's via WEB UI</a><br>
 <a href="2.3-Configure-your-ftcSoundBar-by-editing-the-config-file">2.3 Configure your ftcSoundBar by editing the config file</a><br>
 
 **Chapter 3: Use your ftcSoundBar with your favorite controller**
