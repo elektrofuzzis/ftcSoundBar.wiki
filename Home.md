@@ -10,7 +10,7 @@ This Chapter describes how to build up your own ftcSoundBar from scratch. If you
 <a href="1.2-Build-the-software">1.2 Build the software<a><br>
 <a href="1.3-Flashing-the-firmware">1.3 Flashing the firmware<a>
 
-**Chapter 2: Configure your ftcSoundBar via SD-Card and WEB-UI**
+**Chapter 2: Configuring the ftcSoundBar via SD-Card and WEB-UI**
 
 <a href="2.1-Connect-the-ftcSoundBar-to-your-wifi-network">2.1 Connect your ftcSoundBar to your wifi network</a><br>
 <a href="2.2-Configure-your-ftcSoundBar's-via-WEB-UI">2.2 Configure your ftcSoundBar's via WEB UI</a><br>
@@ -18,9 +18,10 @@ This Chapter describes how to build up your own ftcSoundBar from scratch. If you
 <a href="2.4-Uploading-sound-files">2.4 Uploading sound files</a><br>
 <a href="2.5-Update-firmware">2.5 Update firmware</a><br>
 
-**Chapter 3: Use your ftcSoundBar with your favorite controller**
+**Chapter 3: Useing the ftcSoundBar**
 
-<a href="3.1-fischertechnik-TXT">3.1 fischertechnik TXT</a><br>
+3.1 WEB-UI
+<a href="3.2-fischertechnik-TXT">3.2 fischertechnik TXT</a><br>
 3.2 fischertechnik TX<br>
 3.3 ftDuino<br>
 3.4 esp-32 family<br>
