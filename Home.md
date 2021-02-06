@@ -20,15 +20,15 @@ This Chapter describes how to build up your own ftcSoundBar from scratch. If you
 
 **Chapter 3: Using the ftcSoundBar**
 
-3.1 WEB-UI<br><br>
+3.1 WEB-UI<br>
 <a href="3.2-fischertechnik-TXT">3.2 fischertechnik TXT</a><br>
 <a href="3.2.1-ROBOPro-using-local-wifi">3.2.1 ROBOPro using local wifi</a><br>
 <a href="3.2.2-ROBOPro-using-TXT's-AP-wifi-mode">3.2.2 ROBOPro using TXT's AP wifi mode</a><br>
 <a href="3.2.3-ROBOPro-using-i²c-bus">3.2.3 ROBOPro using i²c-bus</a><br>
-<a href="3.2.4-CFW-and-python-using-wifi">3.2.4 CFW and python using wifi</a><br><br>
-<a href="3.3 fischertechnik TX">3.3-fischertechnik-TX</a><br><br>
-<a href="3.4 ftDuino">3.4-ftDuino</a><br><br>
-3.5 TX-Pi<br><br>
-3.6 ATMEL-based Arduino boards<br><br>
-3.7 esp-32 family<br><br>
-3.8 Raspberry
+<a href="3.2.4-CFW-and-python-using-wifi">3.2.4 CFW and python using wifi</a><br>
+<a href="3.3 fischertechnik TX">3.3-fischertechnik-TX</a><br>
+<a href="3.4 ftDuino">3.4-ftDuino</a><br>
+3.5 TX-Pi<br>
+3.6 ATMEL-based Arduino boards<br>
+3.7 esp-32 family<br>
+3.8 Raspberry<br>
