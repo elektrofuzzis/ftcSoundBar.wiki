@@ -16,7 +16,7 @@ This Chapter describes how to build up your own ftcSoundBar from scratch. If you
 <a href="2.2-Configure-your-ftcSoundBar's-via-WEB-UI">2.2 Configure your ftcSoundBar's via WEB UI</a><br>
 <a href="2.3-Configure-your-ftcSoundBar-by-editing-the-config-file">2.3 Configure your ftcSoundBar by editing the config file</a><br>
 <a href="2.4-Uploading-sound-files">2.4 Uploading sound files</a><br>
-<a href="2.5-Update-firmware 2.5">Update firmware</a><br>
+<a href="2.5-Update-firmware">2.5 Update firmware</a><br>
 
 **Chapter 3: Use your ftcSoundBar with your favorite controller**
 
